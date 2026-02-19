@@ -1,0 +1,9 @@
+a= 2
+aaa = 3458
+aniket = 2345                    # RULE_1: variable start with an alphabet.
+_gullu = 456                     # RULE_2: variable start with an underscore.
+ullu123 = 678
+aniket_tyagi = 345674
+# 1234Aniket = 4567              # RULE_3:   variable are not start with an numbers.
+# @aniket = 456                  # RULE_4:  variable are not start with an special charachters.
+# aniket@tyagi = 2435  due to synatx @ symbole
